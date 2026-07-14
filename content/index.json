@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "hello-world",
+    "title": "Hello World — 博客开篇",
+    "date": "2026-07-14",
+    "excerpt": "这是我的第一篇博文。后续会在这里记录嵌入式学习全过程，包含STM32开发、PCB布线、软件工具配置、代码排错与项目实战。",
+    "tags": ["随笔", "个人成长"],
+    "readingTime": 2
+  },
+  {
+    "slug": "getting-started",
+    "title": "静态个人博客从零搭建指南",
+    "date": "2026-07-10",
+    "excerpt": "纯前端静态博客，基于HTML+CSS+JS+Markdown构建，无需后端服务器，一键部署到GitHub Pages，永久免费访问。",
+    "tags": ["前端", "博客搭建", "教程"],
+    "readingTime": 5
+  }
+]

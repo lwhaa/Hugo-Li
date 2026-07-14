@@ -1,0 +1,43 @@
+[
+  {
+    "type": "group",
+    "title": "STM32单片机开发",
+    "icon": "📁",
+    "children": [
+      { "slug": "stm32/env-setup", "title": "环境搭建", "tags": ["STM32", "Keil", "工具链"] },
+      { "slug": "stm32/basic-peripherals", "title": "基础外设例程", "tags": ["STM32", "GPIO", "UART", "SPI"] },
+      { "slug": "stm32/project-practice", "title": "项目实战", "tags": ["STM32", "项目"] }
+    ]
+  },
+  {
+    "type": "group",
+    "title": "PCB硬件电路设计",
+    "icon": "📁",
+    "children": [
+      { "slug": "pcb/schematic", "title": "原理图绘制", "tags": ["PCB", "原理图", "立创EDA"] },
+      { "slug": "pcb/layout-rules", "title": "PCB布线规范", "tags": ["PCB", "Layout", "信号完整性"] },
+      { "slug": "pcb/copper-integrity", "title": "铺铜与信号完整性", "tags": ["PCB", "铺铜", "EMC"] }
+    ]
+  },
+  {
+    "type": "single",
+    "slug": "c-language",
+    "title": "C语言编程与代码调试",
+    "icon": "📄",
+    "tags": ["C语言", "调试", "指针"]
+  },
+  {
+    "type": "single",
+    "slug": "git-management",
+    "title": "Git工程管理",
+    "icon": "📄",
+    "tags": ["Git", "版本控制"]
+  },
+  {
+    "type": "single",
+    "slug": "notes-bugs",
+    "title": "学习随笔与BUG排坑记录",
+    "icon": "📄",
+    "tags": ["随笔", "BUG", "排坑"]
+  }
+]
